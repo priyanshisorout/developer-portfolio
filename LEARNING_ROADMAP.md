@@ -226,7 +226,7 @@ The project will gradually evolve from the existing Python Student Attendance Ma
 
 ## MENTORSHIP PLAN
 
-**Planned Mentor:** A faculty member from the Computer Science and Engineering department or a senior student experienced in full-stack development.
+**Planned Mentor:** Mr. Feroz Ahmed, Mr. Mohd Shadav, Ms Jyoti Yadav
 
 **Purpose:**
 - Seek guidance on technical learning.
