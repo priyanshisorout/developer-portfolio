@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Priyanshi Sorout | Developer Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #2c2c2c;
+            line-height: 1.75;
+            max-width: 900px;
+            margin: 48px auto;
+            padding: 0 24px;
+            background: #ffffff;
+        }
+
+        header {
+            border-bottom: 4px solid #1F4E79;
+            padding-bottom: 24px;
+            margin-bottom: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .intro {
+            flex: 1;
+        }
+
+        h1 {
+            color: #1F4E79;
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        .profile-photo {
+            width: 155px;
+            height: 155px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center;
+            border: 4px solid #2E75B6;
+            flex-shrink: 0;
+        }
+
+        h2 {
+            color: #2E75B6;
+            font-size: 1.15rem;
+            margin: 32px 0 14px;
+            padding-left: 12px;
+            border-left: 5px solid #2E75B6;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #1F4E79;
+            color: #ffffff;
+            padding: 4px 14px;
+            border-radius: 16px;
+            font-size: 0.82rem;
+            margin: 4px 4px 4px 0;
+        }
+
+        .card {
+            border: 1px solid #d0d8e4;
+            border-radius: 8px;
+            padding: 20px 22px;
+            margin: 12px 0;
+            background: #f7faff;
+        }
+
+        .card h3 {
+            color: #1F4E79;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            margin-bottom: 6px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+        }
+
+        th {
+            background: #1F4E79;
+            color: #ffffff;
+            padding: 10px 12px;
+            text-align: left;
+            font-size: 0.9rem;
+        }
+
+        td {
+            padding: 9px 12px;
+            border-bottom: 1px solid #e0e8f0;
+            font-size: 0.9rem;
+        }
+
+        tr:nth-child(even) td {
+            background: #f0f5fb;
+        }
+
+        a {
+            color: #2E75B6;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 48px;
+            padding-top: 18px;
+            border-top: 1px solid #d0d8e4;
+            text-align: center;
+            font-size: 0.82rem;
+            color: #888888;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column-reverse;
+                align-items: flex-start;
+            }
+
+            .profile-photo {
+                width: 125px;
+                height: 125px;
+            }
+
+            h1 {
+                font-size: 1.65rem;
+            }
+
+            body {
+                margin: 25px auto;
+                padding: 0 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- INTRODUCTION -->
+
+    <header>
+
+        <div class="intro">
+
+            <h1>Hi, I am Priyanshi Sorout</h1>
+
+            <p>
+                B.Tech Computer Science Engineering Student
+                <br>
+                K.R. Mangalam University, Gurugram
+            </p>
+
+            <p style="margin-top: 12px;">
+                <span class="badge">Python</span>
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">Linux</span>
+                <span class="badge">Git & GitHub</span>
+                <span class="badge">Shell Scripting</span>
+                <span class="badge">REST APIs</span>
+            </p>
+
+        </div>
+
+        <img
+            src="profile.jpg"
+            alt="Priyanshi Sorout - Profile Photograph"
+            class="profile-photo"
+        >
+
+    </header>
+
+
+    <!-- ABOUT ME -->
+
+    <h2>About Me</h2>
+
+    <p>
+        I am a Computer Science Engineering student interested
+        in software development and building practical
+        applications. I am currently strengthening my
+        programming, web development, and computer science
+        fundamentals. My primary career interest is
+        Full-Stack Development, with a focus on creating
+        useful and user-friendly web applications.
+    </p>
+
+
+    <!-- FEATURED PROJECTS -->
+
+    <h2>Featured Projects</h2>
+
+    <div class="card">
+
+        <h3>CSE103 Lab — GitHub Collaboration & API Interaction</h3>
+
+        <p>
+            K.R. Mangalam University | CSE103 Lab
+        </p>
+
+        <p>
+            A structured lab repository covering Git workflows,
+            Linux shell scripting, Markdown documentation,
+            REST API interaction using curl and Postman,
+            and debugging techniques.
+        </p>
+
+        <p>
+            <strong>Tech Stack:</strong>
+            Python, Bash, Git, GitHub, curl, jq, Linux
+        </p>
+
+        <p>
+            <a
+                href="https://github.com/priyanshisorout/cse103-lab-LAB3"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                View Repository on GitHub →
+            </a>
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>Developer Portfolio Index</h3>
+
+        <p>
+            A centralised index of my repositories,
+            a six-semester learning roadmap,
+            and a coding platform progress tracker.
+        </p>
+
+        <p>
+            <strong>Tech Stack:</strong>
+            Markdown, HTML, CSS, GitHub
+        </p>
+
+        <p>
+            <a
+                href="https://github.com/priyanshisorout/developer-portfolio"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                View Repository on GitHub →
+            </a>
+        </p>
+
+    </div>
+
+
+    <!-- TECHNICAL SKILLS -->
+
+    <h2>Technical Skills</h2>
+
+    <table>
+
+        <tr>
+            <th>Category</th>
+            <th>Technologies</th>
+        </tr>
+
+        <tr>
+            <td>Languages</td>
+            <td>
+                Python, HTML, CSS, JavaScript (Beginner)
+            </td>
+        </tr>
+
+        <tr>
+            <td>Tools</td>
+            <td>
+                Git, GitHub, VS Code, Linux Terminal
+            </td>
+        </tr>
+
+        <tr>
+            <td>Development</td>
+            <td>
+                Web Development, Shell Scripting, REST APIs
+            </td>
+        </tr>
+
+        <tr>
+            <td>Concepts</td>
+            <td>
+                File Systems, Process Management,
+                Markdown, API Interaction
+            </td>
+        </tr>
+
+        <tr>
+            <td>Platforms</td>
+            <td>
+                HackerRank, LeetCode, freeCodeCamp
+            </td>
+        </tr>
+
+    </table>
+
+
+    <!-- CERTIFICATIONS AND PROGRESS -->
+
+    <h2>Certifications & Progress</h2>
+
+    <div class="card">
+
+        <p>
+            <strong>HackerRank:</strong>
+            Python programming practice.
+        </p>
+
+        <p>
+            <strong>LeetCode:</strong>
+            Easy-level problem-solving practice.
+        </p>
+
+        <p>
+            <strong>freeCodeCamp:</strong>
+            Responsive Web Design learning.
+        </p>
+
+    </div>
+
+
+    <!-- LEARNING ROADMAP -->
+
+    <h2>Learning Roadmap</h2>
+
+    <p>
+        I have planned a structured six-semester learning
+        roadmap covering core computer science concepts,
+        databases, web development, and my chosen
+        specialisation: <strong>Full-Stack Development.</strong>
+    </p>
+
+    <p>
+        My goal is to strengthen my technical foundations,
+        build real-world projects, and develop
+        industry-relevant development skills throughout
+        my degree.
+    </p>
+
+    <p style="margin-top: 10px;">
+
+        <a
+            href="https://github.com/priyanshisorout/developer-portfolio/blob/main/LEARNING_ROADMAP.md"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            View My Six-Semester Learning Roadmap →
+        </a>
+
+    </p>
+
+
+    <!-- CONTACT -->
+
+    <h2>Contact</h2>
+
+    <p>
+        <strong>GitHub:</strong>
+
+        <a
+            href="https://github.com/priyanshisorout"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            github.com/priyanshisorout
+        </a>
+    </p>
+
+    <p>
+        <strong>LinkedIn:</strong>
+
+        <a
+            href="https://www.linkedin.com/in/priyanshi-sorout-11b793430/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            View LinkedIn Profile
+        </a>
+    </p>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        Built with HTML & CSS • Hosted on GitHub Pages
+        • Updated December 2026
+
+    </footer>
+
+</body>
+</html>
